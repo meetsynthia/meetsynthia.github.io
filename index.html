@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Synthia · Private</title>
-  <meta name="description" content="The inner circle. What you see on the feed is just the surface. This is where the rest lives." />
-  <meta property="og:title" content="Synthia · Private" />
-  <meta property="og:description" content="The inner circle. What you see on the feed is just the surface. This is where the rest lives." />
+  <title>Synthia ¬∑ Private</title>
+  <meta name="description" content="Half German. Half French. Berlin ¬∑ Paris. What you see on the feed is just the beginning." />
+  <meta property="og:title" content="Synthia ¬∑ Private" />
+  <meta property="og:description" content="Half German. Half French. Berlin ¬∑ Paris. What you see on the feed is just the beginning." />
   <meta property="og:image" content="https://meetsynthia.github.io/preview.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -55,7 +55,7 @@
       opacity: 0.4;
     }
 
-    /* ── Hero ── */
+    /* ‚îÄ‚îÄ Hero ‚îÄ‚îÄ */
     .hero {
       position: relative;
       min-height: 100svh;
@@ -116,8 +116,19 @@
       font-weight: 300;
       font-style: italic;
       color: var(--text-muted);
-      margin-bottom: 2.5rem;
+      margin-bottom: 0.75rem;
       letter-spacing: 0.04em;
+    }
+
+    .hero__location {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      opacity: 0.6;
+      margin-bottom: 2.5rem;
     }
 
     .hero__divider {
@@ -136,7 +147,7 @@
       line-height: 1.75;
     }
 
-    /* ── CTA Button ── */
+    /* ‚îÄ‚îÄ CTA Button ‚îÄ‚îÄ */
     .btn-primary {
       display: inline-flex;
       align-items: center;
@@ -181,12 +192,70 @@
       flex-shrink: 0;
     }
 
-    /* ── Packages Section ── */
+    /* ‚îÄ‚îÄ Persona Strip ‚îÄ‚îÄ */
+    .persona-strip {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 3.5rem 1.5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0;
+      overflow: hidden;
+    }
+
+    .persona-strip__inner {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 0;
+      max-width: 720px;
+      width: 100%;
+    }
+
+    .persona-item {
+      flex: 1;
+      text-align: center;
+      padding: 1rem 2rem;
+      position: relative;
+    }
+
+    .persona-item + .persona-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 40px;
+      width: 1px;
+      background: var(--border);
+    }
+
+    .persona-item__label {
+      font-size: 0.6rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0.7;
+      margin-bottom: 0.5rem;
+    }
+
+    .persona-item__value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-primary);
+      opacity: 0.85;
+    }
+
+    /* ‚îÄ‚îÄ Packages Section ‚îÄ‚îÄ */
     .packages {
       position: relative;
       z-index: 2;
       padding: 5rem 1.5rem 6rem;
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto;
     }
 
@@ -221,7 +290,7 @@
 
     .packages-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 1px;
       border: 1px solid var(--border);
       background: var(--border);
@@ -261,6 +330,28 @@
       transform: scaleX(1);
     }
 
+    .package-card--featured {
+      background: var(--surface);
+    }
+
+    .package-card--featured::after {
+      transform: scaleX(1);
+      opacity: 0.6;
+    }
+
+    .package-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-size: 0.55rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--black);
+      background: var(--accent);
+      padding: 0.25rem 0.6rem;
+      opacity: 0.9;
+    }
+
     .package-icon {
       font-size: 1.25rem;
       margin-bottom: 0.25rem;
@@ -290,7 +381,7 @@
       border-top: 1px solid var(--border);
     }
 
-    /* ── About Strip ── */
+    /* ‚îÄ‚îÄ About Strip ‚îÄ‚îÄ */
     .about-strip {
       position: relative;
       z-index: 2;
@@ -306,7 +397,7 @@
       font-style: italic;
       font-weight: 300;
       color: var(--text-primary);
-      line-height: 1.5;
+      line-height: 1.55;
       margin-bottom: 2rem;
       opacity: 0.85;
     }
@@ -314,12 +405,12 @@
     .about-strip p {
       font-size: 0.85rem;
       color: var(--text-muted);
-      line-height: 1.8;
+      line-height: 1.85;
       max-width: 480px;
       margin: 0 auto;
     }
 
-    /* ── Final CTA ── */
+    /* ‚îÄ‚îÄ Final CTA ‚îÄ‚îÄ */
     .final-cta {
       position: relative;
       z-index: 2;
@@ -343,25 +434,10 @@
       max-width: 360px;
       margin-left: auto;
       margin-right: auto;
+      line-height: 1.75;
     }
 
-    /* ── Footer ── */
-    footer {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      padding: 2rem 1.5rem;
-      border-top: 1px solid var(--border);
-    }
-
-    footer p {
-      font-size: 0.7rem;
-      letter-spacing: 0.1em;
-      color: var(--text-muted);
-      opacity: 0.5;
-    }
-
-    /* ── Social Links ── */
+    /* ‚îÄ‚îÄ Social Links ‚îÄ‚îÄ */
     .social-links {
       position: relative;
       z-index: 2;
@@ -406,7 +482,23 @@
       color: var(--accent);
     }
 
-    /* ── Scroll reveal ── */
+    /* ‚îÄ‚îÄ Footer ‚îÄ‚îÄ */
+    footer {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer p {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      opacity: 0.5;
+    }
+
+    /* ‚îÄ‚îÄ Scroll reveal ‚îÄ‚îÄ */
     .reveal {
       opacity: 0;
       transform: translateY(24px);
@@ -423,17 +515,24 @@
     .reveal-delay-3 { transition-delay: 0.3s; }
     .reveal-delay-4 { transition-delay: 0.4s; }
 
-    /* ── Responsive ── */
-    @media (max-width: 480px) {
+    /* ‚îÄ‚îÄ Responsive ‚îÄ‚îÄ */
+    @media (max-width: 600px) {
       .packages-grid {
         grid-template-columns: 1fr;
+      }
+      .persona-strip__inner {
+        flex-direction: column;
+        gap: 2rem;
+      }
+      .persona-item + .persona-item::before {
+        display: none;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- ── HERO ── -->
+  <!-- ‚îÄ‚îÄ HERO ‚îÄ‚îÄ -->
   <section class="hero">
     <div class="hero__bg"></div>
     <div class="hero__vignette"></div>
@@ -441,7 +540,8 @@
       <p class="hero__eyebrow reveal">@meetsynthia</p>
       <h1 class="hero__name reveal reveal-delay-1">Synthia</h1>
       <p class="hero__subtitle reveal reveal-delay-2">Fashion. Light. Feeling.</p>
-      <div class="hero__divider reveal reveal-delay-2"></div>
+      <p class="hero__location reveal reveal-delay-2">Berlin ¬∑ Paris</p>
+      <div class="hero__divider reveal reveal-delay-3"></div>
       <p class="hero__tagline reveal reveal-delay-3">
         What you see on the feed is just the surface.<br />
         This is where the rest lives.
@@ -455,70 +555,94 @@
     </div>
   </section>
 
-  <!-- ── PACKAGES ── -->
+  <!-- ‚îÄ‚îÄ PERSONA STRIP ‚îÄ‚îÄ -->
+  <div class="persona-strip reveal">
+    <div class="persona-strip__inner">
+      <div class="persona-item">
+        <div class="persona-item__label">Based in</div>
+        <div class="persona-item__value">Berlin ¬∑ Paris</div>
+      </div>
+      <div class="persona-item">
+        <div class="persona-item__label">Known for</div>
+        <div class="persona-item__value">Fashion &amp; editorial</div>
+      </div>
+      <div class="persona-item">
+        <div class="persona-item__label">This channel</div>
+        <div class="persona-item__value">The unfiltered version</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ‚îÄ‚îÄ PACKAGES ‚îÄ‚îÄ -->
   <section class="packages">
     <p class="section-label reveal">Exclusive access</p>
-    <h2 class="section-title reveal reveal-delay-1">Choose what you want</h2>
+    <h2 class="section-title reveal reveal-delay-1">Choose your moment</h2>
     <p class="section-intro reveal reveal-delay-2">
-      Each package is a different level of closeness.<br />
-      All of them are things you won't find anywhere else.
+      Everything here exists outside the feed.<br />
+      Chosen by me. Sent to you. Nothing held back.
     </p>
 
     <div class="packages-grid">
       <a href="https://t.me/Synthias_Society_bot" target="_blank" rel="noopener" class="package-card reveal">
-        <div class="package-icon">📸</div>
+        <div class="package-icon">üì∏</div>
         <div class="package-name">Photo</div>
-        <div class="package-desc">A single, hand-selected image. The kind that stays with you.</div>
-        <div class="package-price">4,99 €</div>
+        <div class="package-desc">One image. Chosen by me, not the algorithm. The kind I don't post anywhere else.</div>
+        <div class="package-price">7,99 ‚Ç¨</div>
       </a>
 
       <a href="https://t.me/Synthias_Society_bot" target="_blank" rel="noopener" class="package-card reveal reveal-delay-1">
-        <div class="package-icon">🎬</div>
-        <div class="package-name">Video</div>
-        <div class="package-desc">10 seconds. Shot for you. Nothing like this on the main feed.</div>
-        <div class="package-price">12,99 €</div>
+        <div class="package-icon">üé¨</div>
+        <div class="package-name">Reel</div>
+        <div class="package-desc">Twenty seconds that don't exist on any feed. Made for this moment. Shot for you.</div>
+        <div class="package-price">14,99 ‚Ç¨</div>
       </a>
 
-      <a href="https://t.me/Synthias_Society_bot" target="_blank" rel="noopener" class="package-card reveal reveal-delay-2">
-        <div class="package-icon">🖤</div>
-        <div class="package-name">The Full Set</div>
-        <div class="package-desc">Photos + Video + everything in between. The complete experience.</div>
-        <div class="package-price">24,99 €</div>
+      <a href="https://t.me/Synthias_Society_bot" target="_blank" rel="noopener" class="package-card package-card--featured reveal reveal-delay-2">
+        <div class="package-badge">Best value</div>
+        <div class="package-icon">üñ§</div>
+        <div class="package-name">Private Set</div>
+        <div class="package-desc">One photo. One reel. The same moment, two ways. The complete picture.</div>
+        <div class="package-price">19,99 ‚Ç¨</div>
       </a>
 
       <a href="https://t.me/Synthias_Society_bot" target="_blank" rel="noopener" class="package-card reveal reveal-delay-3">
-        <div class="package-icon">💌</div>
-        <div class="package-name">Synthia · Private</div>
-        <div class="package-desc">Monthly access. Always updated. Always exclusive. The full inner circle.</div>
-        <div class="package-price">9,99 € / month</div>
+        <div class="package-icon">üíå</div>
+        <div class="package-name">Synthia ¬∑ Private</div>
+        <div class="package-desc">Write to me directly. Monthly exclusive drops. The version of me that isn't public.</div>
+        <div class="package-price">14,99 ‚Ç¨ / month</div>
       </a>
     </div>
   </section>
 
-  <!-- ── ABOUT ── -->
+  <!-- ‚îÄ‚îÄ ABOUT ‚îÄ‚îÄ -->
   <section class="about-strip">
     <blockquote class="reveal">
-      "I don't post for likes.<br />I post because I can."
+      "I don't share everything.<br />
+      But what I share here ‚Äî<br />
+      that's the real part."
     </blockquote>
     <p class="reveal reveal-delay-1">
-      Fashion. Light. The kind of presence
-      that makes you stop scrolling. There's more, and it lives here.
+      Half German. Half French. Based between Berlin and Paris.<br /><br />
+      The feed shows what I want the world to see.
+      This is what I keep for the people who actually look.
     </p>
   </section>
 
-  <!-- ── FINAL CTA ── -->
+  <!-- ‚îÄ‚îÄ FINAL CTA ‚îÄ‚îÄ -->
   <section class="final-cta">
-    <h2 class="final-cta__title reveal">You know where to look.</h2>
-    <p class="final-cta__sub reveal reveal-delay-1">The private version exists. Link below.</p>
+    <h2 class="final-cta__title reveal">You found the right place.</h2>
+    <p class="final-cta__sub reveal reveal-delay-1">
+      The rest of me lives here.<br />Not on the feed. Not anywhere public.
+    </p>
     <a href="https://t.me/Synthias_Society_bot" target="_blank" rel="noopener" class="btn-primary reveal reveal-delay-2">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/>
       </svg>
-      Open Synthia · Private
+      Open Synthia ¬∑ Private
     </a>
   </section>
 
-  <!-- ── SOCIAL LINKS ── -->
+  <!-- ‚îÄ‚îÄ SOCIAL LINKS ‚îÄ‚îÄ -->
   <section class="social-links reveal">
     <p class="section-label">Follow along</p>
     <div class="social-row">
@@ -543,9 +667,9 @@
     </div>
   </section>
 
-  <!-- ── FOOTER ── -->
+  <!-- ‚îÄ‚îÄ FOOTER ‚îÄ‚îÄ -->
   <footer>
-    <p>© 2025 Synthia · All rights reserved · @meetsynthia</p>
+    <p>¬© 2026 Synthia ¬∑ All rights reserved ¬∑ @meetsynthia</p>
   </footer>
 
   <script>
